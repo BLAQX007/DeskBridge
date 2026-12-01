@@ -1,8 +1,12 @@
 # DeskBridge
+<img width="981" height="707" alt="LOGIN PAGE" src="https://github.com/user-attachments/assets/8235d446-3b30-4ad6-9be4-f68a8d98b4b7" />
+<img width="985" height="704" alt="permission to run fixing" src="https://github.com/user-attachments/assets/69beb1a0-d6fd-45dd-92e2-db515323691c" />
 
 Automated IT triage, an ITIL-style help desk and consent-gated remote remediation, built with the Python standard library (plus optional `psutil`).
 
 The ticket arrives **already diagnosed**, with **history**, and can be **fixed with proof**.
+<img width="975" height="697" alt="ticket 2" src="https://github.com/user-attachments/assets/87307a92-7b00-4b96-a2dc-a0d8aad8a978" />
+
 
 ## What makes it different
 
@@ -43,6 +47,9 @@ python main.py                         # terminal 2 (run several windows)
 | Client (tenant globex) | `client2` | `pass1234` |
 | Internal IT (acme) | `tech1` | `admin1234` |
 | MSP tech (acme + globex) | `msp_tech` | `msp12345` |
+
+<img width="985" height="704" alt="permission to run fixing" src="https://github.com/user-attachments/assets/28383302-cca1-4ba9-9ffa-d8eaab480bdf" />
+
 
 **Demo script (about 2 minutes)**
 1. `python simulate_incident.py` creates 4 tickets from "different PCs" and an incident opens.
