@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+deskbridge_report_*.csv
+*.pem
+.env

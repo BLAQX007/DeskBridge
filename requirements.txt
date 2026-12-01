@@ -1,0 +1,2 @@
+# Optional but recommended: richer diagnostics (CPU, per-process RAM, cross-platform RAM)
+psutil>=5.9
